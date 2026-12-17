@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.exe
+collector/evidence_store/
+agent/ap_local_evidence/
+.DS_Store

@@ -1,0 +1,25 @@
+{
+  "model_type": "DecisionTreeClassifier",
+  "max_depth": 4,
+  "window_seconds": 2,
+  "rolling_buffer_seconds": 30,
+  "features": [
+    "deauth_count",
+    "disassoc_count",
+    "beacon_count",
+    "unique_bssid_for_ssid",
+    "rssi_mean_dbm",
+    "rssi_std_dbm"
+  ],
+  "thresholds": {
+    "deauth_flood_min_count": 17,
+    "disassoc_flood_min_count": 4,
+    "evil_twin_min_unique_bssid": 2,
+    "evil_twin_min_beacon_rate": 28
+  },
+  "evaluation_summary": {
+    "test_samples": 108,
+    "false_positive_rate": 0.0,
+    "avg_inference_latency_us": 4.61
+  }
+}
